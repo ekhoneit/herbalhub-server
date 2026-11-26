@@ -16,7 +16,8 @@ const DEFAULT_SETTINGS = {
   duplicateOrderWindowHours: 24,
   duplicateOrderMessage: "আপনি সম্প্রতি একটি অর্ডার করেছেন। আমাদের টিম সেটি প্রসেস করছে। অর্ডারে কোনো পরিবর্তন করতে চাইলে অনুগ্রহ করে আমাদের সাথে যোগাযোগ করুন।",
   gtmId: "",
-  pixelId: ""
+  pixelId: "",
+  pixelTestEventCode: ""
 };
 
 // Get Store Settings (Public for Storefront and Admin)
@@ -55,12 +56,14 @@ const updateStoreSettings = async (req, res) => {
       duplicateOrderWindowHours,
       duplicateOrderMessage,
       gtmId,
-      pixelId
+      pixelId,
+      pixelTestEventCode
     } = req.body;
 
     const dataToUpdate = {};
     if (gtmId !== undefined) dataToUpdate.gtmId = gtmId?.trim() || "";
     if (pixelId !== undefined) dataToUpdate.pixelId = pixelId?.trim() || "";
+    if (pixelTestEventCode !== undefined) dataToUpdate.pixelTestEventCode = pixelTestEventCode?.trim() || "";
     if (siteTitle !== undefined) dataToUpdate.siteTitle = siteTitle.trim() || 'Herbalhub';
     if (logo !== undefined) dataToUpdate.logo = logo || null;
     if (footerLogo !== undefined) dataToUpdate.footerLogo = footerLogo || null;
