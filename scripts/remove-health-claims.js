@@ -21,7 +21,7 @@ const flex = (s) => {
   for (const [one, two] of NUKTA) out = out.split(two).join(one).split(one).join(`(?:${one}|${two})`);
   return out.replace(/ /g, '(?: |\\u00A0|&nbsp;)');
 };
-const rx = (s) => new RegExp(s.split('~').map(flex).join('\\s*'));
+const rx = (s) => new RegExp(s.split('~').map(flex).join('[\\s\\u200B]*'));
 
 const TEXT = {
   'product:6:description': [
