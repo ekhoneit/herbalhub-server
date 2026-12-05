@@ -53,7 +53,7 @@ async function main() {
       code: "HERBAL_HEALTH",
       name: "Herbal & Ayurvedic Health",
       image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500",
-      description: "Natural herbal remedies, supplements, and wellness essentials",
+      description: "Natural herbal products and everyday wellness essentials",
       status: true,
     },
   });
@@ -76,7 +76,7 @@ async function main() {
     update: {},
     create: {
       code: "NATURAL_SUPPLIMENT",
-      name: "Natural Supplement",
+      name: "Natural Wellness",
       image: "https://images.unsplash.com/photo-1577401239170-897942555fb3?w=500",
       mainCategoryId: mainCat.id,
       status: true,

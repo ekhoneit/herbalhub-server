@@ -458,7 +458,7 @@ exports.sendEmailDirect = async ({
     case "welcome": {
       const dashboardUrl = origin
         ? `${origin}/my-account`
-        : "https://herbalhubbd.com/my-account";
+        : "https://shukriabd.com/my-account";
       const welcomeEmailHtml = await render(
         emailTemplates.welcome({
           userEmail: email,
@@ -477,7 +477,7 @@ exports.sendEmailDirect = async ({
     case "password-reset-confirmation": {
       const loginUrl = origin
         ? `${origin}/login`
-        : "https://herbalhubbd.com/login";
+        : "https://shukriabd.com/login";
       const resetEmailHtml = await render(
         emailTemplates.passwordResetConfirmation({
           userEmail: email,
