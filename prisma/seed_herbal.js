@@ -96,11 +96,11 @@ async function main() {
   });
 
   const subCatImmunity = await prisma.subCategory.upsert({
-    where: { code: "IMMUNITY_BOOSTER" },
+    where: { code: "DAILY_VITALITY" },
     update: {},
     create: {
-      code: "IMMUNITY_BOOSTER",
-      name: "Immunity & Vitality",
+      code: "DAILY_VITALITY",
+      name: "Daily Vitality",
       categoryId: catSupplements.id,
       status: true,
     },
