@@ -1350,6 +1350,8 @@ model StoreSetting {
   gtmId                       String?  @default("")
   pixelId                     String?  @default("")
   pixelTestEventCode          String?  @default("")
+  // Meta (Facebook) domain verification code, rendered as <meta name="facebook-domain-verification">
+  facebookDomainVerification  String?  @default("")
 
   createdAt       DateTime @default(now())
   updatedAt       DateTime @updatedAt
